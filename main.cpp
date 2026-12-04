@@ -8,12 +8,6 @@ void average_values() {
     (void)average;
 }
 
-void square_value() {
-    int x = 12;
-    int square = x * x;
-    (void)square;
-}
-
 void half_value() {
     int x = 85;
     int half = x / 2;
@@ -28,15 +22,18 @@ void geometric_sum() {
 }
 
 extern "C" int vivid_maple();
-extern "C" void lucid_harbor();
-extern "C" void ivory_kite();
+extern "C" void bright_thorn();
+extern "C" void placid_cove();
+extern "C" void silver_orbit();
+extern "C" void bright_prism();
 
 int main() {
     average_values();
-    square_value();
     half_value();
     geometric_sum();
-    lucid_harbor();
-    ivory_kite();
+    bright_thorn();
+    placid_cove();
+    silver_orbit();
+    bright_prism();
     return vivid_maple();
 }
